@@ -1,0 +1,48 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "DisponibilidadBloqueoApplication",
+            "request": "launch",
+            "mainClass": "com.example.DisponibilidadBloqueo.DisponibilidadBloqueoApplication",
+            "projectName": "DisponibilidadBloqueo",
+            "vmArgs": " -Dcom.sun.management.jmxremote"
+        },
+        {
+            "type": "java",
+            "name": "GestionCanchaHoraApplication",
+            "request": "launch",
+            "mainClass": "com.example.GestionCanchaHora.GestionCanchaHoraApplication",
+            "projectName": "GestionCanchaHora",
+            "vmArgs": " -Dcom.sun.management.jmxremote"
+        },
+        {
+            "type": "java",
+            "name": "ReservaApplication",
+            "request": "launch",
+            "mainClass": "com.example.Reserva.ReservaApplication",
+            "projectName": "Reserva",
+            "vmArgs": " -Dcom.sun.management.jmxremote"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-UserAuthApplication<UserAuth>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.UserAuth.UserAuthApplication",
+            "projectName": "UserAuth",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-ServiceRegistryApplication<ServiceRegistry>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.ServiceRegistry.ServiceRegistryApplication",
+            "projectName": "ServiceRegistry",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
